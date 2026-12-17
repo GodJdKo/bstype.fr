@@ -333,6 +333,41 @@ window.BS_FONTS = [
       { type: "info", span: 2, content: {} },
       { type: "media", span: 2, content: {} }
     ]
+  },
+  {
+    slug: "bscratere",
+    name: "Bscratere",
+    variant: "Bold",
+    category: "A completer",
+    designer: "A completer",
+    year: "2026",
+    cssFamily: "Bscratere",
+    file: "assets/fonts/BSCRATERE-Bold.otf",
+    demoText: "Bscratere",
+    showDemo: true,
+    demoScale: 1,
+    inUse: false,
+    pill: { top: "40%", left: "40%" },
+    familyKey: "BSCRATERE",
+    styles: [
+      { label: "Regular", variant: "", cssFamily: "Bscratere", file: "assets/fonts/BSCRATERE-Regular.otf", weight: 400, style: "normal" },
+      { label: "Bold", variant: "", cssFamily: "Bscratere", file: "assets/fonts/BSCRATERE-Bold.otf", weight: 700, style: "normal" }
+    ],
+    info: [
+      { label: "GENESIS", body: "A completer." },
+      { label: "FUTURE", body: "A completer." }
+    ],
+    infoEn: [
+      { label: "GENESIS", body: "To be written." },
+      { label: "FUTURE", body: "To be written." }
+    ],
+    editorDefaults: { size: 48, lineHeight: 1.25, letterSpacing: 0, color: "D9D9D9", bg: "191919", align: "left" },
+    gridLayout: [
+      { type: "editor", span: 2, content: {} },
+      { type: "characterset", span: 2, content: {} },
+      { type: "info", span: 2, content: {} },
+      { type: "media", span: 2, content: {} }
+    ]
   }
 ];
 
