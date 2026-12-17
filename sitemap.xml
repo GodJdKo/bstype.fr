@@ -56,9 +56,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bstype.fr/fonts/bssecam/"/>
   </url>
   <url>
-    <loc>https://www.bstype.fr/fonts/bscratere/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.bstype.fr/fonts/bscratere/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.bstype.fr/fonts/bscratere/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bstype.fr/fonts/bscratere/"/>
+    <loc>https://www.bstype.fr/fonts/cratere/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.bstype.fr/fonts/cratere/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bstype.fr/fonts/cratere/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bstype.fr/fonts/cratere/"/>
   </url>
 </urlset>

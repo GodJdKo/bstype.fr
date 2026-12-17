@@ -335,23 +335,23 @@ window.BS_FONTS = [
     ]
   },
   {
-    slug: "bscratere",
-    name: "Bscratere",
+    slug: "cratere",
+    name: "Cratere",
     variant: "Bold",
     category: "Serif, Text & Display",
     designer: "Lucas Pernet",
     year: "2026",
-    cssFamily: "Bscratere",
-    file: "assets/fonts/BSCRATERE-Bold.otf",
-    demoText: "Bscratere",
+    cssFamily: "Cratere",
+    file: "assets/fonts/CRATERE-Bold.otf",
+    demoText: "Cratere",
     showDemo: true,
     demoScale: 1,
     inUse: false,
     pill: { top: "40%", left: "40%" },
-    familyKey: "BSCRATERE",
+    familyKey: "CRATERE",
     styles: [
-      { label: "Regular", variant: "", cssFamily: "Bscratere", file: "assets/fonts/BSCRATERE-Regular.otf", weight: 400, style: "normal" },
-      { label: "Bold", variant: "", cssFamily: "Bscratere", file: "assets/fonts/BSCRATERE-Bold.otf", weight: 700, style: "normal" }
+      { label: "Regular", variant: "", cssFamily: "Cratere", file: "assets/fonts/CRATERE-Regular.otf", weight: 400, style: "normal" },
+      { label: "Bold", variant: "", cssFamily: "Cratere", file: "assets/fonts/CRATERE-Bold.otf", weight: 700, style: "normal" }
     ],
     info: [
       { label: "GENESIS", body: "A completer." },

@@ -164,16 +164,16 @@
 }
 
 @font-face {
-  font-family: "Bscratere";
-  src: url("../fonts/BSCRATERE-Regular.otf") format("opentype");
+  font-family: "Cratere";
+  src: url("../fonts/CRATERE-Regular.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Bscratere";
-  src: url("../fonts/BSCRATERE-Bold.otf") format("opentype");
+  font-family: "Cratere";
+  src: url("../fonts/CRATERE-Bold.otf") format("opentype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
